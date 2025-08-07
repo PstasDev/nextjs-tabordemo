@@ -32,7 +32,7 @@ import {
 const data = {
   teams: [
     {
-      name: "Szent László Gimi",
+      name: "Szent László Gimnázium",
       logo: School,
       plan: "Enterprise",
     },
